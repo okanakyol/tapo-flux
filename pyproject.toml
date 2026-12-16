@@ -1,0 +1,20 @@
+[project]
+name = "tapo-flux"
+version = "0.1.0"
+description = "Local Tapo bulb controls using python-kasa"
+readme = "README.md"
+authors = [
+    { name = "Okan Akyol", email = "akyol.okan01@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "python-kasa>=0.13.0",
+    "tapo>=0.13.0",
+]
+
+[project.scripts]
+tapo-flux = "tapo_flux:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
